@@ -10,7 +10,7 @@ public class Driver {
         driver.addProduct();
         driver.printProduct();
     }
-//Notes
+//Notes  again
     private void addProduct() {
         System.out.print("Enter the Product Name:  ");
         String productName = input.nextLine();
