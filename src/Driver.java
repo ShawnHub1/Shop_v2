@@ -10,7 +10,7 @@ public class Driver {
         driver.addProduct();
         driver.printProduct();
     }
-
+//Notes
     private void addProduct() {
         System.out.print("Enter the Product Name:  ");
         String productName = input.nextLine();
@@ -26,6 +26,7 @@ public class Driver {
         boolean inCurrentProductLine = false;
         if (currentProduct == 'y')
             inCurrentProductLine = true;
+
 
         product = new Product(productName, productCode, unitCost, inCurrentProductLine);
 
